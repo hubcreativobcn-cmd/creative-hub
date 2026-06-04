@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative Hub | Produce. Crea. Conecta.</title>
+    <meta name="description" content="Creative Hub reúne producción musical, audiovisual, estrategia, espacios creativos y gestión para artistas, músicos y creadores de contenido." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Creative Hub inicio">
+        <img src="Imagenes/creative-hub-logo.png" alt="Creative Hub" />
+        <span class="brand-name">Creative Hub</span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#trabajos">Trabajos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#presupuesto">Presupuesto</a>
+        <a href="#proceso">Método</a>
+        <a href="#equipo">Equipo</a>
+      </nav>
+      <a class="header-cta" href="#contacto">Agenda una sesión</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- HERO — propuesta de valor inmediata -->
+      <section class="hero" id="inicio">
+        <div class="hero-media" aria-hidden="true">
+          <picture>
+            <source srcset="Imagenes/IMG_7444.HEIC" type="image/heic" />
+            <img src="Imagenes/IMG_7444.jpg" alt="" width="4032" height="3024" />
+          </picture>
+          <div class="hero-glow"></div>
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">Produce · Crea · Conecta</p>
+          <h1>Creative<br>Hub</h1>
+          <p class="hero-statement">El estudio completo para artistas que quieren lanzar en serio.</p>
+          <p class="hero-sub">Música, video, marca y estrategia, todo en un mismo lugar. Sin freelancers dispersos. Sin fricción.</p>
+
+          <!-- Prueba social / señales de confianza -->
+          <ul class="trust-bar" aria-label="Servicios disponibles">
+            <li><span class="trust-dot"></span>Producción musical</li>
+            <li><span class="trust-dot"></span>Contenido audiovisual</li>
+            <li><span class="trust-dot"></span>Estrategia de lanzamiento</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#contacto">Agendar diagnóstico gratis</a>
+            <a class="button ghost" href="#trabajos">Ver trabajos</a>
+          </div>
+        </div>
+
+        <div class="hero-scroll" aria-hidden="true">
+          <span></span>
+        </div>
+      </section>
+
+      <!-- INTRO — qué somos, sin jargón -->
+      <section class="section intro" id="nosotros">
+        <div class="intro-lead">
+          <p class="section-kicker">¿Qué es Creative Hub?</p>
+          <h2>No es un estudio. Es un ecosistema.</h2>
+        </div>
+        <div class="intro-body">
+          <p class="intro-p">La mayoría de artistas pierden tiempo y dinero coordinando productores, editores, diseñadores y managers por separado. Creative Hub reúne todos esos roles en un equipo que ya trabaja junto.</p>
+          <div class="intro-stats">
+            <div class="stat-card">
+              <span class="stat-n">5</span>
+              <span class="stat-l">servicios integrados</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-n">1</span>
+              <span class="stat-l">punto de contacto</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-n">∞</span>
+              <span class="stat-l">formatos de lanzamiento</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICIOS — categorías con tarjetas expandibles -->
+      <section class="section services-section" id="servicios">
+        <div class="section-heading compact">
+          <div>
+            <p class="section-kicker">Servicios</p>
+            <h2>Elige dónde necesitas impulso</h2>
+          </div>
+          <p class="section-desc">Toca cualquier servicio para ver el detalle completo y solicitar un presupuesto.</p>
+        </div>
+        <div class="svc-categories" data-svc-categories></div>
+      </section>
+
+      <!-- PRESUPUESTO AUTOMATICO -->
+      <section class="section budget-section" id="presupuesto">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Presupuesto automático</p>
+            <h2>Calcula una ruta aproximada</h2>
+          </div>
+          <p class="section-desc">Selecciona servicios, ajusta el alcance y envía el resumen para que podamos cerrar una propuesta real.</p>
+        </div>
+        <div class="budget-estimator" data-budget-estimator></div>
+      </section>
+
+      <!-- TRABAJOS — portafolio -->
+      <section class="section work-section" id="trabajos">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Portafolio</p>
+            <h2>Trabajos destacados</h2>
+          </div>
+          <div class="filter-controls" aria-label="Filtrar trabajos" data-work-filters></div>
+        </div>
+        <div class="work-grid" data-work-grid></div>
+      </section>
+
+      <!-- PROCESO — flujo claro de 3 pasos -->
+      <section class="section process" id="proceso">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Método</p>
+            <h2>De la idea al calendario de publicación</h2>
+          </div>
+          <p class="section-desc">Tres etapas claras. Sin reuniones que no llevan a nada.</p>
+        </div>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-num-wrap"><span class="step-num">01</span></div>
+            <div class="step-body">
+              <h3>Diagnóstico</h3>
+              <p>Definimos objetivo, audiencia, referencias, recursos y fecha de salida. Una llamada de 30 minutos que te ahorra semanas de confusión.</p>
+              <ul class="step-list">
+                <li>Sesión de kickoff</li>
+                <li>Brief creativo</li>
+                <li>Timeline y presupuesto</li>
+              </ul>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-num-wrap"><span class="step-num">02</span></div>
+            <div class="step-body">
+              <h3>Producción</h3>
+              <p>Grabamos, editamos, diseñamos y construimos todos los activos con dirección creativa. Tú apruebas, nosotros ejecutamos.</p>
+              <ul class="step-list">
+                <li>Grabación y edición</li>
+                <li>Dirección creativa</li>
+                <li>Revisiones incluidas</li>
+              </ul>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-num-wrap"><span class="step-num">03</span></div>
+            <div class="step-body">
+              <h3>Lanzamiento</h3>
+              <p>Organizamos entregables, fechas y publicaciones. Todo listo para que puedas enfocarte en tu audiencia, no en archivos.</p>
+              <ul class="step-list">
+                <li>Calendario editorial</li>
+                <li>Activos por plataforma</li>
+                <li>Tablero compartido</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EQUIPO -->
+      <section class="section team-section" id="equipo">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Equipo</p>
+            <h2>Los roles que mueven tu proyecto</h2>
+          </div>
+          <p class="section-desc">Un equipo que ya sabe trabajar junto. Sin coordinación extra de tu parte.</p>
+        </div>
+        <div class="team-grid" data-team-grid></div>
+      </section>
+
+      <!-- HUB OPERATIVO -->
+      <section class="section hub-section" id="hub">
+        <div class="hub-copy">
+          <p class="section-kicker">Hub operativo</p>
+          <h2>Agenda, reuniones y tablero en un solo punto.</h2>
+          <p>Conectamos tus herramientas favoritas: Calendly, Google Meet, Notion o ClickUp. Todo el proyecto, sin salir de un solo lugar.</p>
+          <a class="button primary hub-cta" href="#contacto">Empezar ahora</a>
+        </div>
+        <div class="hub-board">
+          <div class="hub-tabs" data-hub-tabs></div>
+          <div class="hub-panel" data-hub-panel></div>
+        </div>
+      </section>
+
+      <!-- CONTACTO — formulario mejorado -->
+      <section class="contact" id="contacto">
+        <div class="contact-copy">
+          <p class="section-kicker">Conversemos</p>
+          <h2>Cuéntanos qué quieres crear.</h2>
+          <p>Deja el objetivo de tu proyecto y te proponemos la ruta más clara en menos de 24 horas.</p>
+          <ul class="contact-promises">
+            <li>
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Respuesta en menos de 24h
+            </li>
+            <li>
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Diagnóstico inicial sin costo
+            </li>
+            <li>
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              Sin compromiso hasta que estés listo
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" data-contact-form>
+          <div class="form-row">
+            <label>
+              Nombre
+              <input type="text" name="name" placeholder="¿Cómo te llamas?" required />
+            </label>
+            <label>
+              Proyecto
+              <select name="project" required>
+                <option value="">¿Qué necesitas?</option>
+                <option>Producción musical</option>
+                <option>Contenido audiovisual</option>
+                <option>Distribución y lanzamiento</option>
+                <option>Renta de espacio</option>
+                <option>Asesoría artística</option>
+                <option>Paquete completo</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Cuéntanos
+            <textarea name="message" rows="5" placeholder="¿Qué quieres lanzar? ¿En qué fecha? ¿Con qué presupuesto? Mientras más detalle, mejor ruta te damos."></textarea>
+          </label>
+          <button class="button primary" type="submit">Preparar mi solicitud →</button>
+          <p class="form-status" data-form-status role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <p class="footer-logo">Creative Hub</p>
+        <p class="footer-tagline">Produce · Crea · Conecta</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#equipo">Equipo</a>
+        <a href="mailto:hubcreativobcn@gmail.com">Email</a>
+      </nav>
+      <p class="footer-legal">© 2025 Creative Hub. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
