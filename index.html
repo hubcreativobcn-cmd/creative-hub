@@ -20,7 +20,6 @@
       <nav class="nav" aria-label="Navegación principal">
         <a href="#trabajos">Trabajos</a>
         <a href="#servicios">Servicios</a>
-        <a href="#presupuesto">Presupuesto</a>
         <a href="#proceso">Método</a>
         <a href="#equipo">Equipo</a>
       </nav>
@@ -92,40 +91,31 @@
         </div>
       </section>
 
-      <!-- SERVICIOS — categorías con tarjetas expandibles -->
+      <!-- SERVICIOS — presentación mejorada con tabs y CTA por servicio -->
       <section class="section services-section" id="servicios">
         <div class="section-heading compact">
           <div>
             <p class="section-kicker">Servicios</p>
             <h2>Elige dónde necesitas impulso</h2>
           </div>
-          <p class="section-desc">Toca cualquier servicio para ver el detalle completo y solicitar un presupuesto.</p>
+          <p class="section-desc">Cada servicio puede contratarse solo o combinarse. Cuéntanos tu etapa y armamos la ruta correcta.</p>
         </div>
-        <div class="svc-categories" data-svc-categories></div>
+        <div class="service-layout">
+          <aside class="service-tabs" data-service-tabs aria-label="Servicios Creative Hub"></aside>
+          <article class="service-panel" data-service-panel></article>
+        </div>
       </section>
 
-      <!-- PRESUPUESTO AUTOMATICO -->
-      <section class="section budget-section" id="presupuesto">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">Presupuesto automático</p>
-            <h2>Calcula una ruta aproximada</h2>
-          </div>
-          <p class="section-desc">Selecciona servicios, ajusta el alcance y envía el resumen para que podamos cerrar una propuesta real.</p>
-        </div>
-        <div class="budget-estimator" data-budget-estimator></div>
-      </section>
-
-      <!-- TRABAJOS — portafolio -->
+      <!-- TRABAJOS — portafolio por categoría -->
       <section class="section work-section" id="trabajos">
         <div class="section-heading">
           <div>
             <p class="section-kicker">Portafolio</p>
             <h2>Trabajos destacados</h2>
           </div>
-          <div class="filter-controls" aria-label="Filtrar trabajos" data-work-filters></div>
+          <p class="section-desc">Música, videoclips y branding en carrusel. Cada categoría muestra producciones reales del estudio.</p>
         </div>
-        <div class="work-grid" data-work-grid></div>
+        <div class="work-categories" data-work-portfolio></div>
       </section>
 
       <!-- PROCESO — flujo claro de 3 pasos -->
@@ -262,7 +252,7 @@
         <a href="#servicios">Servicios</a>
         <a href="#trabajos">Trabajos</a>
         <a href="#equipo">Equipo</a>
-        <a href="mailto:hubcreativobcn@gmail.com">Email</a>
+        <a href="#contacto">Contacto</a>
       </nav>
       <p class="footer-legal">© 2025 Creative Hub. Todos los derechos reservados.</p>
     </footer>
